@@ -1,0 +1,28 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.container{
+    height: 70vh;
+    width: 50vw;
+    background-color: rgb(70, 178, 17);
+    display: flex;
+    margin: 0 auto;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-content: center;
+    justify-content: center;
+}
+
+.child{
+    height: 25%;
+    width: 40%;
+    background-color: rgb(234, 16, 220);
+    border: 2px solid black;
+   align-content: center;
+   color: rgb(241, 243, 244);
+   text-align: center;
+}
